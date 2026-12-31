@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://work29d-1.vercel.app/",
+      "destination": "https://www.facebook.com/somoynews.tv/",
       "permanent": false,
       "missing": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "source": "/(.*)",
-      "destination": "https://work29d-1.vercel.app/",
+      "destination": "https://www.facebook.com/somoynews.tv/",
       "permanent": false,
       "missing": [
         {
